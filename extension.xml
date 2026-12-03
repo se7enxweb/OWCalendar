@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>OWCalendar</name>
-        <version>3.0</version>
+        <version>3.1</version>
+        <status>approved</status>
         <copyright>2012 OPEN WIDE</copyright>
         <license>GNU General Public License v3.0</license>
         <info_url>http://projects.ez.no/owcalendar</info_url>

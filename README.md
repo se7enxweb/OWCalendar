@@ -25,3 +25,5 @@ Changelog
 
 3.0 : Warning : New ajax call
 	Supports custom ajax variables to preserve environment variables (exemple: current uri, current node id...)
+
+**Official status:** Officially Approved for Exponential 6.
